@@ -1,16 +1,22 @@
-## Hi there 👋
+# Erik Böning
 
-<!--
-**erik-boening/erik-boening** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Wirtschaftsmathematiker (M.Sc.) mit Promotion in Mathematik (Universität Rostock, magna cum laude, 2026).
+Sechs Jahre Forschung in Stochastik und Simulation, zwölf Semester Lehre, u. a. in Finanz- und Versicherungsmathematik.
+Ziel: Einstieg ins Aktuariat mit Ausbildung zum Aktuar (DAV).
 
-Here are some ideas to get you started:
+## Projekte
+- **[Motor-Insurance-Pricing](https://github.com/erik-boening/Motor-Insurance-Pricing)**:
+  Fallstudie zur Kfz-Haftpflicht-Tarifierung auf synthetischen Daten mit Poisson- und Gamma-GLMs,
+  Monte-Carlo-Vergleich mit der Modellwahrheit und Excel-Tarifrechner mit sichtbarem Rechenweg
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Dissertation
+*Applications of Random Matrix Theory to Deep Neural Networks* (Universität Rostock, 2026)
+
+## Schwerpunkte
+Wahrscheinlichkeitstheorie · stochastische Prozesse · Zufallsmatrizen · statistische Inferenz · Monte-Carlo-Simulation
+
+## Werkzeuge
+R · Python · C · SQL · Git · LaTeX
+
+## Kontakt
+[LinkedIn](https://www.linkedin.com/in/erik-boening/)
