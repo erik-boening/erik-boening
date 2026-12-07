@@ -12,7 +12,7 @@
 </p>
 
 Wirtschaftsmathematiker (M.Sc.) mit Promotion in Mathematik (Universität Rostock, magna cum laude, 2026).
-Sechs Jahre Forschung in Stochastik und Simulation, zwölf Semester Lehre, u. a. in Finanz- und Versicherungsmathematik.
+Sechs Jahre Forschung an der Schnittstelle von KI und Wahrscheinlichkeitstheorie, zwölf Semester Lehre, u. a. in Finanz- und Versicherungsmathematik.
 Ziel: Ausbildung zum Aktuar (DAV).
 
 ## Projekte
