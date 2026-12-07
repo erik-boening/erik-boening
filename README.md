@@ -5,6 +5,8 @@
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
+## ▶ Slideshow: Excel-Tarifrechner im Überblick
+
 <p align="center">
   <a href="https://github.com/erik-boening/Motor-Insurance-Pricing">
     <img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/tarifrechner_slideshow.gif" width="100%" alt="Slideshow durch die fünf Blätter des Excel-Tarifrechners aus dem Projekt Motor-Insurance-Pricing">
