@@ -7,9 +7,41 @@
 
 <p align="center">
   <a href="https://github.com/erik-boening/Motor-Insurance-Pricing">
-    <img src="https://raw.githubusercontent.com/erik-boening/Motor-Insurance-Pricing/main/tariff/SYNTHETIC_calculator_preview.png" width="720" alt="Excel-Tarifrechner aus dem Projekt Motor-Insurance-Pricing">
+    <img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/assets/tarifrechner_slideshow.gif" width="100%" alt="Slideshow durch die fünf Blätter des Excel-Tarifrechners aus dem Projekt Motor-Insurance-Pricing">
   </a>
 </p>
+
+**Blätter einzeln ansehen** · [Excel-Datei herunterladen](https://github.com/erik-boening/Motor-Insurance-Pricing/raw/main/tariff/SYNTHETIC_calculator.xlsx)
+
+<details>
+<summary><b>1. Tarifrechner</b>: Risikoprofil eingeben, Schadenbedarf ablesen</summary>
+<br>
+<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/assets/01_tarifrechner.png" width="100%" alt="Excel-Blatt Tarifrechner">
+</details>
+
+<details>
+<summary><b>2. Tarifvergleich</b>: zehn Profile und Alterskurven</summary>
+<br>
+<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/assets/02_tarifvergleich.png" width="100%" alt="Excel-Blatt Tarifvergleich">
+</details>
+
+<details>
+<summary><b>3. Tariffaktoren</b>: Modellparameter und GLM-Koeffizienten</summary>
+<br>
+<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/assets/03_tariffaktoren.png" width="100%" alt="Excel-Blatt Tariffaktoren">
+</details>
+
+<details>
+<summary><b>4. Erläuterungen</b>: Rechenlogik und fachliche Grenzen</summary>
+<br>
+<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/assets/04_erlaeuterungen.png" width="100%" alt="Excel-Blatt Erläuterungen">
+</details>
+
+<details>
+<summary><b>5. Rechenweg</b>: Auszug aus den einzelnen Formelschritten</summary>
+<br>
+<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/assets/05_rechenweg.png" width="100%" alt="Excel-Blatt Rechenweg">
+</details>
 
 Wirtschaftsmathematiker (M.Sc.) mit Promotion in Mathematik (Universität Rostock, magna cum laude, 2026).
 Sechs Jahre Forschung an der Schnittstelle von KI und Wahrscheinlichkeitstheorie, zwölf Semester Lehre, u. a. in Finanz- und Versicherungsmathematik.
