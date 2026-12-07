@@ -13,7 +13,7 @@
 
 Wirtschaftsmathematiker (M.Sc.) mit Promotion in Mathematik (Universität Rostock, magna cum laude, 2026).
 Sechs Jahre Forschung in Stochastik und Simulation, zwölf Semester Lehre, u. a. in Finanz- und Versicherungsmathematik.
-Ziel: Einstieg ins Aktuariat mit Ausbildung zum Aktuar (DAV).
+Ziel: Ausbildung zum Aktuar (DAV).
 
 ## Projekte
 - **[Motor-Insurance-Pricing](https://github.com/erik-boening/Motor-Insurance-Pricing)**:
