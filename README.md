@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/erik-boening/Motor-Insurance-Pricing">
-    <img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/assets/tarifrechner_slideshow.gif" width="100%" alt="Slideshow durch die fünf Blätter des Excel-Tarifrechners aus dem Projekt Motor-Insurance-Pricing">
+    <img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/tarifrechner_slideshow.gif" width="100%" alt="Slideshow durch die fünf Blätter des Excel-Tarifrechners aus dem Projekt Motor-Insurance-Pricing">
   </a>
 </p>
 
@@ -16,31 +16,31 @@
 <details>
 <summary><b>1. Tarifrechner</b>: Risikoprofil eingeben, Schadenbedarf ablesen</summary>
 <br>
-<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/assets/01_tarifrechner.png" width="100%" alt="Excel-Blatt Tarifrechner">
+<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/01_tarifrechner.png" width="100%" alt="Excel-Blatt Tarifrechner">
 </details>
 
 <details>
 <summary><b>2. Tarifvergleich</b>: zehn Profile und Alterskurven</summary>
 <br>
-<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/assets/02_tarifvergleich.png" width="100%" alt="Excel-Blatt Tarifvergleich">
+<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/02_tarifvergleich.png" width="100%" alt="Excel-Blatt Tarifvergleich">
 </details>
 
 <details>
 <summary><b>3. Tariffaktoren</b>: Modellparameter und GLM-Koeffizienten</summary>
 <br>
-<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/assets/03_tariffaktoren.png" width="100%" alt="Excel-Blatt Tariffaktoren">
+<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/03_tariffaktoren.png" width="100%" alt="Excel-Blatt Tariffaktoren">
 </details>
 
 <details>
 <summary><b>4. Erläuterungen</b>: Rechenlogik und fachliche Grenzen</summary>
 <br>
-<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/assets/04_erlaeuterungen.png" width="100%" alt="Excel-Blatt Erläuterungen">
+<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/04_erlaeuterungen.png" width="100%" alt="Excel-Blatt Erläuterungen">
 </details>
 
 <details>
 <summary><b>5. Rechenweg</b>: Auszug aus den einzelnen Formelschritten</summary>
 <br>
-<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/assets/05_rechenweg.png" width="100%" alt="Excel-Blatt Rechenweg">
+<img src="https://raw.githubusercontent.com/erik-boening/erik-boening/main/05_rechenweg.png" width="100%" alt="Excel-Blatt Rechenweg">
 </details>
 
 Wirtschaftsmathematiker (M.Sc.) mit Promotion in Mathematik (Universität Rostock, magna cum laude, 2026).
