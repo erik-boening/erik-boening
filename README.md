@@ -20,7 +20,7 @@
   <b><a href="https://github.com/erik-boening/Auszahlplan-oder-Leibrente">Zum Projekt</a></b> · <a href="https://github.com/erik-boening/Auszahlplan-oder-Leibrente/blob/main/Vorschau.pdf">Alle Seiten als PDF</a>
 </p>
 
-Wirtschaftsmathematiker (M.Sc.) mit Promotion in Mathematik (Universität Rostock, magna cum laude, 2026).
+Wirtschaftsmathematiker, Dr. rer. nat. (Universität Rostock, magna cum laude, 2026).
 Sechs Jahre Forschung an der Schnittstelle von KI und Wahrscheinlichkeitstheorie, zwölf Semester Lehre, u. a. in Finanz- und Versicherungsmathematik.
 Ziel: Ausbildung zum Aktuar (DAV).
 
