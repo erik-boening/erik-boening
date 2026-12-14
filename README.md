@@ -84,7 +84,7 @@ Ziel: Ausbildung zum Aktuar (DAV).
 Wahrscheinlichkeitstheorie · stochastische Prozesse · Zufallsmatrizen · statistische Inferenz · Monte-Carlo-Simulation
 
 ## Werkzeuge
-Python · Power BI (DAX, Power Query) · Git · LaTeX
+R · Python · C · SQL · Excel · Power BI (DAX, Power Query) · Git · LaTeX
 
 ## Kontakt
 [LinkedIn](https://www.linkedin.com/in/erik-boening/)
